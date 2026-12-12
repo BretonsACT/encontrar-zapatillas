@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 15:34:07",
+  "updated_at": "2026-12-12 00:02:22",
   "size_eu": "42.5",
   "source": "MCP Live Shoe Price Extractor (Runnea + Multi-Store España)",
   "models": [
@@ -11,14 +11,19 @@
       "affinity": "99%",
       "why_fits": "👟 Tu zapatilla actual en uso. Nueva generación con espuma FlyteFoam Blast MAX, geometría en trampolín mejorada y máxima reactividad para tus 10 km a 5:15 min/km.",
       "decathlon_available": true,
-      "updated_at": "2026-12-04 15:34:07",
+      "updated_at": "2026-12-12 00:02:22",
       "stores": [
         {
-          "name": "Atmósfera Sport 👟 (Novablast 6)",
-          "price": 104.0,
-          "original": 160.0,
+          "name": "ASICS Outlet",
+          "price": 105.0,
+          "original": 150.0,
           "stock_42_5": true,
           "available_sizes": [
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41.5",
             "42",
             "42.5",
             "43.5",
@@ -27,10 +32,13 @@
             "45",
             "46",
             "46.5",
-            "47"
+            "47",
+            "48",
+            "49",
+            "50.5"
           ],
           "shipping": "Envío gratis • En stock (42.5 EU)",
-          "url": "https://www.atmosferasport.es/asics/zapatillas-de-running-asics-novablast-6-hombre-negro-khaki-178347.html?flt=92&subid=_sidi_or_org_yyyes_esc_yyytn3o1046yyycn1o1063395_sidf_"
+          "url": "https://prf.hn/click/camref:1011l8LMT/creativeref:1100l42585/pubref:_sidi_or_org_yyyes_esc_yyytn3o187yyycn1o1039307_sidf_/ar:feed-ASICS-Outlet-ES/destination:https://outlet.asics.com/es/es-es/novablast-5/p/1011B974-003.html?size=9.5&amp;width=Standard"
         },
         {
           "name": "Alltricks España 🚴 (Novablast 6)",
@@ -38,7 +46,6 @@
           "original": 160.0,
           "stock_42_5": true,
           "available_sizes": [
-            "39",
             "40",
             "40.5",
             "41.5",
@@ -63,7 +70,6 @@
           "stock_42_5": true,
           "available_sizes": [
             "40",
-            "40.5",
             "41.5",
             "42",
             "42.5",
@@ -99,15 +105,21 @@
           "url": "https://faf.i-run.es/?P4F4735849BB221S1UD413a4d0285597V4&argsite=_sidi_or_org_yyyes_esc_yyytn3o314yyycn1o1063395_sidf_&gdpr=__gdpr_consent--702__&flt=66&subid=_sidi_or_org_yyyes_esc_yyytn3o314yyycn1o1063395_sidf_"
         },
         {
-          "name": "Amazon España 📦",
+          "name": "Be Urban Running 👟 (Novablast 6)",
           "price": 120.0,
-          "original": 150.0,
+          "original": 160.0,
           "stock_42_5": true,
           "available_sizes": [
-            "42.5"
+            "42",
+            "42.5",
+            "43.5",
+            "44",
+            "44.5",
+            "45",
+            "46"
           ],
           "shipping": "Envío gratis • En stock (42.5 EU)",
-          "url": "https://www.amazon.es/dp/B0F8VBVZX4/ref=asc_df_B0F8VBVZX41796227200000?ie=UTF8&linkCode=xm2&tag=gt-1-1-21&linkCode=df0&psc=1"
+          "url": "https://beurbanrunning.com/products/1011c243_750"
         },
         {
           "name": "Decathlon España 💙",
@@ -127,14 +139,19 @@
       "affinity": "98%",
       "why_fits": "Perfecta para 5:15 min/km. Geometría trampolín y espuma FF Blast+ ECO / MAX para los 10 km.",
       "decathlon_available": true,
-      "updated_at": "2026-12-04 15:34:07",
+      "updated_at": "2026-12-12 00:02:22",
       "stores": [
         {
-          "name": "Atmósfera Sport 👟 (Novablast 6)",
-          "price": 104.0,
-          "original": 160.0,
+          "name": "ASICS Outlet",
+          "price": 90.0,
+          "original": 150.0,
           "stock_42_5": true,
           "available_sizes": [
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41.5",
             "42",
             "42.5",
             "43.5",
@@ -143,10 +160,13 @@
             "45",
             "46",
             "46.5",
-            "47"
+            "47",
+            "48",
+            "49",
+            "50.5"
           ],
           "shipping": "Envío gratis • En stock (42.5 EU)",
-          "url": "https://www.atmosferasport.es/asics/zapatillas-de-running-asics-novablast-6-hombre-negro-khaki-178347.html?flt=92&subid=_sidi_or_org_yyyes_esc_yyytn3o1046yyycn1o1063395_sidf_"
+          "url": "https://prf.hn/click/camref:1011l8LMT/creativeref:1100l42585/pubref:_sidi_or_org_yyyes_esc_yyytn3o187yyycn1o1022029_sidf_/ar:feed-ASICS-Outlet-ES/destination:https://outlet.asics.com/es/es-es/novablast-4-lite-show/p/1011B900-001.html?size=9.5&amp;width=Standard"
         },
         {
           "name": "Alltricks España 🚴 (Novablast 6)",
@@ -154,7 +174,6 @@
           "original": 160.0,
           "stock_42_5": true,
           "available_sizes": [
-            "39",
             "40",
             "40.5",
             "41.5",
@@ -179,7 +198,6 @@
           "stock_42_5": true,
           "available_sizes": [
             "40",
-            "40.5",
             "41.5",
             "42",
             "42.5",
@@ -249,7 +267,7 @@
       "affinity": "96%",
       "why_fits": "⚡ Alternativa directa en Decathlon: Mediasuela reactiva VFOAM / Pebax® para volar a 5:15 pace con 60 días de prueba.",
       "decathlon_available": true,
-      "updated_at": "2026-12-04 15:34:07",
+      "updated_at": "2026-12-12 00:02:22",
       "stores": [
         {
           "name": "Decathlon España Oficial 💙",
@@ -261,7 +279,7 @@
         },
         {
           "name": "Alltricks España 🚴",
-          "price": 109.99,
+          "price": 129.99,
           "original": 139.99,
           "stock_42_5": true,
           "available_sizes": [
@@ -285,31 +303,17 @@
       "affinity": "95%",
       "why_fits": "Zapatilla super equilibrada (~255g) con PureGEL y FF Blast+ para rodajes diarios cómodos de 10 km.",
       "decathlon_available": true,
-      "updated_at": "2026-12-04 15:34:07",
+      "updated_at": "2026-12-12 00:02:22",
       "stores": [
         {
-          "name": "Atmósfera Sport 👟 (GEL-Cumulus 28)",
-          "price": 97.5,
+          "name": "ASICS Outlet",
+          "price": 80.0,
           "original": 160.0,
           "stock_42_5": true,
           "available_sizes": [
-            "41.5",
-            "42.5",
-            "44",
-            "44.5",
-            "46",
-            "46.5",
-            "47"
-          ],
-          "shipping": "Envío gratis • En stock (42.5 EU)",
-          "url": "https://www.atmosferasport.es/asics/zapatillas-de-running-asics-gel-cumulus-28-hombre-negro-neon-azul-178735.html?flt=92&subid=_sidi_or_org_yyyes_esc_yyytn3o1046yyycn1o1062931_sidf_"
-        },
-        {
-          "name": "Alltricks España 🚴 (GEL-Cumulus 28)",
-          "price": 98.99,
-          "original": 160.0,
-          "stock_42_5": true,
-          "available_sizes": [
+            "39",
+            "39.5",
+            "40",
             "40.5",
             "41.5",
             "42",
@@ -320,10 +324,32 @@
             "45",
             "46",
             "46.5",
-            "47"
+            "47",
+            "48",
+            "49",
+            "50.5"
           ],
           "shipping": "Envío gratis • En stock (42.5 EU)",
-          "url": "https://www.alltricks.es/F-11912-chaussures-running/P-3289538-zapatillas_de_running_asics_gel_cumulus_28_blanco_naranja_para_hombre"
+          "url": "https://prf.hn/click/camref:1011l8LMT/creativeref:1100l42585/pubref:_sidi_or_org_yyyes_esc_yyytn3o187yyycn1o1022930_sidf_/ar:feed-ASICS-Outlet-ES/destination:https://outlet.asics.com/es/es-es/gel-cumulus-26/p/1011B792-006.html?size=9.5&amp;width=Standard"
+        },
+        {
+          "name": "Alltricks España 🚴 (GEL-Cumulus 28)",
+          "price": 94.99,
+          "original": 160.0,
+          "stock_42_5": true,
+          "available_sizes": [
+            "40.5",
+            "41.5",
+            "42",
+            "42.5",
+            "43.5",
+            "44",
+            "44.5",
+            "46",
+            "47"
+          ],
+          "shipping": "Envío 1.99€ • En stock (42.5 EU)",
+          "url": "https://www.alltricks.es/F-11912-chaussures-running/P-3289632-zapatillas_de_running_asics_gel_cumulus_28_lite_show_verde_naranja_para_hombre"
         },
         {
           "name": "i-Run España 🏃 (GEL-Cumulus 28)",
@@ -341,7 +367,6 @@
             "44.5",
             "45",
             "46",
-            "46.5",
             "47",
             "48",
             "49"
@@ -370,11 +395,15 @@
           "url": "https://www.forumsport.com/es-es/asics-zapatilla-running-hombre-gel-cumulus-28-1011c143-1001097996-p"
         },
         {
-          "name": "Be Urban Running 👟 (GEL-Cumulus 28)",
+          "name": "ASICS Outlet (GEL-Cumulus 27)",
           "price": 105.0,
           "original": 160.0,
           "stock_42_5": true,
           "available_sizes": [
+            "39",
+            "39.5",
+            "40",
+            "40.5",
             "41.5",
             "42",
             "42.5",
@@ -384,10 +413,13 @@
             "45",
             "46",
             "46.5",
-            "47"
+            "47",
+            "48",
+            "49",
+            "50.5"
           ],
           "shipping": "Envío gratis • En stock (42.5 EU)",
-          "url": "https://beurbanrunning.com/products/1011c143_750"
+          "url": "https://prf.hn/click/camref:1011l8LMT/creativeref:1100l42585/pubref:_sidi_or_org_yyyes_esc_yyytn3o187yyycn1o1044908_sidf_/ar:feed-ASICS-Outlet-ES/destination:https://outlet.asics.com/es/es-es/gel-cumulus-27/p/1011B960-500.html?size=9.5&amp;width=Standard"
         },
         {
           "name": "Decathlon España 💙",
@@ -407,14 +439,18 @@
       "affinity": "94%",
       "why_fits": "Máxima protección PureGEL + FF Blast+ ECO para rodillas y articulaciones en asfalto duro.",
       "decathlon_available": true,
-      "updated_at": "2026-12-04 15:34:07",
+      "updated_at": "2026-12-12 00:02:22",
       "stores": [
         {
-          "name": "Atmósfera Sport 👟 (GEL-Nimbus 28)",
+          "name": "ASICS Outlet (GEL-Nimbus 27)",
           "price": 120.0,
           "original": 200.0,
           "stock_42_5": true,
           "available_sizes": [
+            "39",
+            "39.5",
+            "40",
+            "40.5",
             "41.5",
             "42",
             "42.5",
@@ -425,14 +461,17 @@
             "46",
             "46.5",
             "47",
-            "48"
+            "48",
+            "48.5",
+            "49",
+            "50.5"
           ],
           "shipping": "Envío gratis • En stock (42.5 EU)",
-          "url": "https://www.atmosferasport.es/asics/zapatillas-de-running-asics-gel-nimbus-28-hombre-blanco-stadium-orange-178343.html?flt=92&subid=_sidi_or_org_yyyes_esc_yyytn3o1046yyycn1o1058964_sidf_"
+          "url": "https://prf.hn/click/camref:1011l8LMT/creativeref:1100l42585/pubref:_sidi_or_org_yyyes_esc_yyytn3o187yyycn1o1039115_sidf_/ar:feed-ASICS-Outlet-ES/destination:https://outlet.asics.com/es/es-es/gel-nimbus-27/p/1011C105-400.html?size=9.5&amp;width=Standard"
         },
         {
           "name": "Forum Sport (GEL-Nimbus 28)",
-          "price": 127.99,
+          "price": 125.99,
           "original": 200.0,
           "stock_42_5": true,
           "available_sizes": [
@@ -442,20 +481,6 @@
           ],
           "shipping": "Envío 3.99€ • En stock (42.5 EU)",
           "url": "https://www.forumsport.com/es-es/asics-zapatilla-running-hombre-gel-nimbus-28-1011c127-1001098030-p"
-        },
-        {
-          "name": "Alltricks España 🚴 (GEL-Nimbus 28)",
-          "price": 128.99,
-          "original": 200.0,
-          "stock_42_5": true,
-          "available_sizes": [
-            "41.5",
-            "42.5",
-            "43.5",
-            "44"
-          ],
-          "shipping": "Envío gratis • En stock (42.5 EU)",
-          "url": "https://www.alltricks.es/F-11912-chaussures-running/P-3289505-zapatillas_de_running_asics_gel_nimbus_28_blanco_naranja_para_hombre"
         },
         {
           "name": "i-Run España 🏃 (GEL-Nimbus 28)",
@@ -485,10 +510,31 @@
             "42.5",
             "43.5",
             "44",
+            "44.5",
+            "45",
+            "46",
             "46.5"
           ],
           "shipping": "Envío gratis • En stock (42.5 EU)",
-          "url": "https://top4running.es/p/asics-gel-nimbus-28-1011c127-004"
+          "url": "https://top4running.es/p/asics-gel-nimbus-28-1011c127-750"
+        },
+        {
+          "name": "Be Urban Running 👟 (GEL-Nimbus 28)",
+          "price": 140.0,
+          "original": 200.0,
+          "stock_42_5": true,
+          "available_sizes": [
+            "41.5",
+            "42",
+            "42.5",
+            "43.5",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "shipping": "Envío gratis • En stock (42.5 EU)",
+          "url": "https://beurbanrunning.com/products/1011c127_403"
         },
         {
           "name": "Decathlon España 💙",
@@ -508,7 +554,7 @@
       "affinity": "93%",
       "why_fits": "☁️ La 'Nimbus' de Decathlon: Espuma MFOAM ultra amortiguada para proteger articulaciones por mucho menos.",
       "decathlon_available": true,
-      "updated_at": "2026-12-04 15:34:07",
+      "updated_at": "2026-12-12 00:02:22",
       "stores": [
         {
           "name": "Decathlon España Oficial 💙",
@@ -520,16 +566,14 @@
         },
         {
           "name": "Alltricks España 🚴",
-          "price": 83.99,
+          "price": 119.99,
           "original": 119.99,
           "stock_42_5": false,
           "available_sizes": [
-            "44",
-            "45",
-            "46"
+            "45"
           ],
-          "shipping": "Envío gratis • Tallas: 44, 45, 46 EU",
-          "url": "https://www.alltricks.es/F-11912-chaussures-running/P-3340811-zapatillas_de_running_kiprun_kipride_beige_para_hombre"
+          "shipping": "Envío gratis • Tallas: 45 EU",
+          "url": "https://www.alltricks.es/F-11912-chaussures-running/P-3340807-zapatillas_de_running_kiprun_kipride_gravel_naranjas_para_hombre"
         }
       ]
     },
@@ -541,8 +585,35 @@
       "affinity": "90%",
       "why_fits": "Ideal si notas fatiga en el arco o tobillo en los últimos km de tu tirada de 10 km gracias al 3D Guidance System.",
       "decathlon_available": true,
-      "updated_at": "2026-12-04 15:34:07",
+      "updated_at": "2026-12-12 00:02:22",
       "stores": [
+        {
+          "name": "ASICS Outlet (GT-2000 14)",
+          "price": 91.0,
+          "original": 160.0,
+          "stock_42_5": true,
+          "available_sizes": [
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41.5",
+            "42",
+            "42.5",
+            "43.5",
+            "44",
+            "44.5",
+            "45",
+            "46",
+            "46.5",
+            "47",
+            "48",
+            "49",
+            "50.5"
+          ],
+          "shipping": "Envío gratis • En stock (42.5 EU)",
+          "url": "https://prf.hn/click/camref:1011l8LMT/creativeref:1100l42585/pubref:_sidi_or_org_yyyes_esc_yyytn3o187yyycn1o1046127_sidf_/ar:feed-ASICS-Outlet-ES/destination:https://outlet.asics.com/es/es-es/gt-1000-14/p/1011C077-100.html?size=9.5&amp;width=Standard"
+        },
         {
           "name": "Forum Sport (GT-2000 14)",
           "price": 103.35,
@@ -553,8 +624,7 @@
             "42",
             "42.5",
             "43.5",
-            "44",
-            "44.5"
+            "44"
           ],
           "shipping": "Envío 3.99€ • En stock (42.5 EU)",
           "url": "https://www.forumsport.com/es-es/asics-zapatilla-running-hombre-gt-2000-14-1011c056-1001072851-p"
@@ -598,7 +668,7 @@
         },
         {
           "name": "Top4Running 🏃 (GT-2000 14)",
-          "price": 131.2,
+          "price": 128.0,
           "original": 160.0,
           "stock_42_5": true,
           "available_sizes": [
@@ -613,19 +683,6 @@
           ],
           "shipping": "Envío gratis • En stock (42.5 EU)",
           "url": "https://top4running.es/p/asics-gt-2000-14-1011c056-300"
-        },
-        {
-          "name": "Running Emotion 👟 (GT-2000 14)",
-          "price": 87.99,
-          "original": 160.0,
-          "stock_42_5": false,
-          "available_sizes": [
-            "41.5",
-            "44",
-            "47"
-          ],
-          "shipping": "Envío gratis • Tallas: 41.5, 44, 47 EU",
-          "url": "https://www.runningemotion.com/es/comprar/zapatilla/asics/gt-2000-14-black-cobalt-burst"
         }
       ]
     }
